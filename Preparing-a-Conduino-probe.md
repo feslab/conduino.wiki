@@ -57,7 +57,6 @@ Dissecting the cable
 14. Use the cotton bud and alcohol to clean the inside of the ends of the steel tube. This is important to ensure the shaft is connected to ground.
 ![Clean tube](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0335.jpg)
 15. Cut a 1 1/4 inch piece of white shrink tubing, and place it on one end of the steel tube.
-ensure the shaft is connected to ground.
 ![Shrink tube](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0332.jpg)
 ![Shrink tube](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0336.jpg)
 16. Feed the wire through the stainless steel tube, until the electrodes exit at the other end.
