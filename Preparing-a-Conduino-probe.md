@@ -1,12 +1,24 @@
-Materials needed:
+Materials needed to make the probe:
 * 316 stainless steel shaft, 1/4 inch outer diameter, length chosen by user. [McMaster link](https://www.mcmaster.com/89495K275)
 * Epoxy [McMaster link](https://www.mcmaster.com/#7605A18)
 * micro-USB cable, in length of either 3ft or 6ft. [Amazon link](https://www.amazon.com/gp/product/B01LX9QGHW/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
 * 1/4 inch white shrink tubing. [Amazon link](https://www.amazon.com/gp/product/B007Z7TUI4/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 * 1/4 inch black shrink tubing.
-* Hobby knife. [Amazon link](https://www.amazon.com/X-Acto-XZ3601-X-ACTO-Knife-Safety/dp/B005KRSWM6/ref=sr_1_3?ie=UTF8&qid=1539317161&sr=8-3&keywords=x-acto+knife)
 * Cotton buds.
 * Rubbing alcohol.
+* Masking tape.
+* Superglue.
+
+Materials needed to make a guard for the electrodes:
+* Polyethylene tubing, 1/4 inch inner diameter.
+* Stainless steel hose clamp. [McMaster link](https://www.mcmaster.com/#5011T141)
+
+Tools needed:
+* Hobby knife. [Amazon link](https://www.amazon.com/X-Acto-XZ3601-X-ACTO-Knife-Safety/dp/B005KRSWM6/ref=sr_1_3?ie=UTF8&qid=1539317161&sr=8-3&keywords=x-acto+knife)
+* Heat gun, or other tool for shrink tubing.
+* Small pliers.
+* Small wire cutters.
+
 
 Dissecting the cable
 1. Open the cable packages and prepare the hobby knife with a sharp new blade
@@ -71,7 +83,7 @@ Dissecting the cable
 20. Gently retract the wires slightly into the steel tube. With the black shrink tubing, the plastic base of the electrodes should fit snugly into the end of the steel tube. Adjust it so the electrodes are pointing vertically. Carefully mix the epoxy according to the instructions, and apply it to the base of the electrodes. Ensure that the base of the electrodes are sealed, so that no water can infiltrate. You may need several applications.
 ![Seal electrodes](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0381.jpg)
 ![Seal electrodes](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0389.jpg)
-21. To protect the electrodes, make a guard by cutting a piece of polyethylene tubing and secure=ing it in place with a hose clamp. If you ant to also use the guard while calibrating the probes, drill a small hole in the side to enable air to leak out when submerged. Drill the hole in the guard before placing it on the probe.
+21. To protect the electrodes, make a guard by cutting a piece of polyethylene tubing and securing it in place with a hose clamp. If you want to also use the guard while calibrating the probes, drill a small hole in the side to enable air to leak out when submerged. Drill the hole in the guard before placing it on the probe.
 ![Make guard](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0390.jpg)
 22. Once the epoxy has hardened, turn the probe upside-down, so that the end with the cable is pointing up. Mix another batch of epoxy and seal the cable end of the steel tube.
 ![Seal other end](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0402.jpg)
