@@ -50,11 +50,13 @@ Dissecting the cable
 ![Prepare holder](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0311.jpg)
 11. Place the electrode holder back onto the electrodes. Fold the loose silver-colored shielding back along the cable.
 ![Prepare holder](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0315.jpg)
-12. Use a small drop of superglue to seal the ends of the red and black wires.
+12. Cut a thin piece of masking tape to protect the electrodes
+![Prepare holder](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0339.jpg)
+13. Use a small drop of superglue to seal the ends of the red and black wires.
 ![Seal wires](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0352.jpg)
-13. Use the cotton bud and alcohol to clean the inside of the ends of the steel tube. This is important to ensure the shaft is connected to ground.
+14. Use the cotton bud and alcohol to clean the inside of the ends of the steel tube. This is important to ensure the shaft is connected to ground.
 ![Clean tube](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0355.jpg)
-14. Cut a 1 1/4 inch piece of white shrink tubing, and place it on one end of the steel tube.
+15. Cut a 1 1/4 inch piece of white shrink tubing, and place it on one end of the steel tube.
 ensure the shaft is connected to ground.
 ![Shrink tube](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0332.jpg)
 ![Shrink tube](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0336.jpg)
