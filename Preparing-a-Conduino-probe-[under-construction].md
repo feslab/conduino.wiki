@@ -1,6 +1,6 @@
 Materials needed:
-* 316 stainless steel shaft, 1/4 inch outer diameter, length chosen by user. [McMaster link]
-* Epoxy [McMaster link](https://www.mcmaster.com/#7605A18)(https://www.mcmaster.com/89495K275)
+* 316 stainless steel shaft, 1/4 inch outer diameter, length chosen by user. [McMaster link](https://www.mcmaster.com/89495K275)
+* Epoxy [McMaster link](https://www.mcmaster.com/#7605A18)
 * micro-USB cable, in length of either 3ft or 6ft. [Amazon link](https://www.amazon.com/gp/product/B01LX9QGHW/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
 * 1/4 inch white shrink tubing. [Amazon link](https://www.amazon.com/gp/product/B007Z7TUI4/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 * 1/4 inch black shrink tubing.
