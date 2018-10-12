@@ -22,3 +22,18 @@ Dissecting the cable
 ![micro-USB cut](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0224.jpg)
 ![micro-USB cut](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0225.jpg)
 ![micro-USB cut](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0229.jpg)
+5. Use the hobby knife to gently pry open the metal shield around the electrodes, then use your hands, or a pair of pliers, to fully remove it
+![Pry shield](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0239.jpg)
+![Pry shield](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0245.jpg)
+![Pry shield](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0249.jpg)
+![Pry shield](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0250.jpg)
+![Pry shield](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0251.jpg)
+6. Cut the silver-colored wire connecting the shielding to the gold-plated metal shield. Leave the wire long.
+![Cut shield](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0254.jpg)
+7. Using small wire cutters, cut the red and black wires; keep the white and green wires.
+![Cut unused wires](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0258.jpg)
+![Cut unused wires](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0260.jpg)
+8. Use the hobby knife to gently loosen the plastic shield around the electrodes. Then remove the plastic shield.
+![Remove plastic shield](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0261.jpg)
+![Remove plastic shield](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0262.jpg)
+![Remove plastic shield](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0264.jpg)
