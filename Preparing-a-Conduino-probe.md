@@ -78,3 +78,4 @@ ensure the shaft is connected to ground.
 ![Seal other end](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0402.jpg)
 23. Move the shrink tubing to ensure it covers the boundary between the steel tube and the cable. Use a heat gun or other appropriate tool to shrink it.
 ![Seal other end](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0415.jpg)
+24. Wait at least 24 hours for the epoxy to fully cure. Test the probe by performing a measurement, using clean saltwater at constant temperature, and check for drift. If possible, compare your probe against a known, reliable one.
