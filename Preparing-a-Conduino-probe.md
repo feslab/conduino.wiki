@@ -55,7 +55,7 @@ Dissecting the cable
 13. Use a small drop of superglue to seal the ends of the red and black wires.
 ![Seal wires](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0352.jpg)
 14. Use the cotton bud and alcohol to clean the inside of the ends of the steel tube. This is important to ensure the shaft is connected to ground.
-![Clean tube](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0355.jpg)
+![Clean tube](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0335.jpg)
 15. Cut a 1 1/4 inch piece of white shrink tubing, and place it on one end of the steel tube.
 ensure the shaft is connected to ground.
 ![Shrink tube](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0332.jpg)
