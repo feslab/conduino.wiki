@@ -43,3 +43,10 @@ Dissecting the cable
 9. Use pliers to remove the spare electrode and metal guide from the plastic holder
 ![Prepare holder](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0274.jpg)
 ![Prepare holder](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0275.jpg)
+10. Use the hobby knife to gradually shave material from the plastic electrode holder, leaving only the guides for the two remaining electrodes.
+![Prepare holder](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0282.jpg)
+![Prepare holder](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0287.jpg)
+![Prepare holder](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0303.jpg)
+![Prepare holder](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0311.jpg)
+11. Place the electrode holder back onto the electrodes. Fold the loose silver-colored shielding back along the cable.
+![Prepare holder](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0315.jpg)
