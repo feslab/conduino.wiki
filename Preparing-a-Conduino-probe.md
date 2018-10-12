@@ -69,7 +69,7 @@ ensure the shaft is connected to ground.
 19. Cut a piece of black shrink tubing, and cut it longitudinally. Place it around the soldering joints at the base of the electrodes.
 ![Hold shaft](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0376.jpg)
 ![Hold shaft](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0380.jpg)
-20. Carefully mix the epoxy according to the instructions, and apply it to the base of the electrodes. Ensure that the base of the electrodes are sealed, so that no water can infiltrate. You may need several applications.
+20. Gently retract the wires slightly into the steel tube. With the black shrink tubing, the plastic base of the electrodes should fit snugly into the end of the steel tube. Adjust it so the electrodes are pointing vertically. Carefully mix the epoxy according to the instructions, and apply it to the base of the electrodes. Ensure that the base of the electrodes are sealed, so that no water can infiltrate. You may need several applications.
 ![Seal electrodes](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0381.jpg)
 ![Seal electrodes](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0389.jpg)
 21. To protect the electrodes, make a guard by cutting a piece of polyethylene tubing and secure=ing it in place with a hose clamp. If you ant to also use the guard while calibrating the probes, drill a small hole in the side to enable air to leak out when submerged. Drill the hole in the guard before placing it on the probe.
