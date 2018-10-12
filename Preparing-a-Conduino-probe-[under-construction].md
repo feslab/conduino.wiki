@@ -37,3 +37,9 @@ Dissecting the cable
 ![Remove plastic shield](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0261.jpg)
 ![Remove plastic shield](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0262.jpg)
 ![Remove plastic shield](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0264.jpg)
+9. Use the hobby knife to trim the plastic holding the electrodes. Remove the plastic holding the electrodes attached to the red and black wires
+![Remove extra plastic](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0267.jpg)
+![Remove extra plastic](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0269.jpg)
+9. Use pliers to remove the spare electrode and metal guide from the plastic holder
+![Prepare holder](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0274.jpg)
+![Prepare holder](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0275.jpg)
