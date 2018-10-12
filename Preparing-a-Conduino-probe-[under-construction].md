@@ -9,5 +9,6 @@ Materials needed:
 * Rubbing alcohol.
 
 Dissecting the cable
-1. Open the cable packages
-
+1. Open the cable packages and prepare the hobby knife with a sharp new blade
+![Cables in packages](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0201.jpg) ![Cables and hobby knife](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0204.jpg)
+2. ![test](https://www.youtube.com/watch?v=DbhGOD8gSIo)
