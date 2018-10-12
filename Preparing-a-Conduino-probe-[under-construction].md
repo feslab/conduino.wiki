@@ -11,4 +11,14 @@ Materials needed:
 Dissecting the cable
 1. Open the cable packages and prepare the hobby knife with a sharp new blade
 ![Cables in packages](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0201.jpg) ![Cables and hobby knife](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0204.jpg)
-2. ![test](https://www.youtube.com/watch?v=DbhGOD8gSIo)
+2. Cut lengthwise the plastic enclosing the micro-USB connector
+![micro-USB](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0210.jpg)
+![micro-USB cut](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0213.jpg)
+![micro-USB cut](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0216.jpg)
+3. Cut gently the rubber cable sheath to remove the plastic enclosing the micro-USB connector
+![micro-USB cut](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0221.jpg)
+4. Use the hobby knife and small pliers to remove the clear plastic protecting the soldering joints
+![micro-USB cut](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0228.jpg)
+![micro-USB cut](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0224.jpg)
+![micro-USB cut](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0225.jpg)
+![micro-USB cut](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0229.jpg)
