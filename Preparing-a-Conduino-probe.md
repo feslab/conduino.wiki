@@ -71,7 +71,10 @@ ensure the shaft is connected to ground.
 ![Hold shaft](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0380.jpg)
 20. Carefully mix the epoxy according to the instructions, and apply it to the base of the electrodes. Ensure that the base of the electrodes are sealed, so that no water can infiltrate. You may need several applications.
 ![Seal electrodes](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0381.jpg)
-21. Once the epoxy has hardened, turn the probe upside-down, so that the end with the cable is pointing up. Mix another batch of epoxy and seal the cable end of the steel tube.
+![Seal electrodes](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0389.jpg)
+21. To protect the electrodes, make a guard by cutting a piece of polyethylene tubing and secure=ing it in place with a hose clamp. If you ant to also use the guard while calibrating the probes, drill a small hole in the side to enable air to leak out when submerged. Drill the hole in the guard before placing it on the probe.
+![Make guard](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0390.jpg)
+22. Once the epoxy has hardened, turn the probe upside-down, so that the end with the cable is pointing up. Mix another batch of epoxy and seal the cable end of the steel tube.
 ![Seal other end](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0402.jpg)
-22. Move the shrink tubing to ensure it covers the boundary between the steel tube and the cable. Use a heat gun or other appropriate tool to shrink it.
+23. Move the shrink tubing to ensure it covers the boundary between the steel tube and the cable. Use a heat gun or other appropriate tool to shrink it.
 ![Seal other end](https://github.com/feslab/conduino/blob/master/probeImages/IMG_0415.jpg)
